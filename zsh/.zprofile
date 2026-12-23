@@ -1,3 +1,7 @@
+# The following lines were added by Docker Desktop to add commands to your PATH.
+export PATH="$PATH:/Users/Lin/.docker/bin"
+# End of Docker Desktop section.
+
 eval $(/opt/homebrew/bin/brew shellenv) #brew.idayer.com
 export HOMEBREW_API_DOMAIN=https://mirrors.ustc.edu.cn/homebrew-bottles/api #brew.idayer.com
 export HOMEBREW_BOTTLE_DOMAIN=https://mirrors.ustc.edu.cn/homebrew-bottles/bottles #brew.idayer.com
@@ -18,3 +22,5 @@ export PATH="/opt/local/bin:/opt/local/sbin:$PATH"
 
 
 export PATH="$HOME/bin:$PATH"
+
+export PATH="$HOME/.elan/bin:$PATH"

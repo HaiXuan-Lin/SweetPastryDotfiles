@@ -140,7 +140,7 @@
   "terminal.integrated.fontFamily": "JetBrainsMonoNL Nerd Font Mono,  FiraCode Nerd Font Mono",
   "terminal.integrated.fontSize": 20,
   "terminal.integrated.fontWeight": "bold",
-  "terminal.integrated.gpuAcceleration": "off",
+  "terminal.integrated.gpuAcceleration": "auto",
   "terminal.integrated.macOptionIsMeta": true,
   "terminal.integrated.smoothScrolling": true,
   // <<< VSCode Terminal <<<
@@ -405,7 +405,7 @@
   // <<< Jupyter Notebook <<<
   // >>> Markdown >>>
   "markdown-preview-enhanced.codeBlockTheme": "vs.css",
-  "markdown-preview-enhanced.enablePreviewZenMode": false,
+  "markdown-preview-enhanced.enablePreviewZenMode": true,
   "markdown-preview-enhanced.enableScriptExecution": true,
   "markdown-preview-enhanced.HTML5EmbedIsAllowedHttp": true,
   "markdown-preview-enhanced.latexEngine": "xelatex",
@@ -475,7 +475,7 @@
     "**/Thumbs.db": false
   },
   "vscode_custom_css.imports": [
-    "file:///Users/Lin/.vscode/extensions/brandonkirbyson.vscode-animations-2.0.8/dist/updateHandler.js"
+    "file:///Users/Lin/.vscode/extensions/brandonkirbyson.vscode-animations-2.0.9/dist/updateHandler.js"
   ],
   "fortran.notifications.releaseNotes": false,
   "extensions.experimental.affinity": {
@@ -503,8 +503,6 @@
   "claudeCode.useTerminal": true,
   "editor.hideCursorInOverviewRuler": true,
   "workbench.experimental.modernUI": false,
-  "window.systemColorTheme": "dark",
-  "window.autoDetectColorScheme": false,
   "workbench.preferredDarkColorTheme": "One Dark Pro Night Flat",
   "workbench.preferredHighContrastColorTheme": "One Dark Pro Night Flat",
   "workbench.preferredHighContrastLightColorTheme": "One Dark Pro Night Flat",
@@ -512,5 +510,6 @@
   "workbench.colorTheme": "One Dark Pro Night Flat",
   "gitlens.graph.details.location": "auto",
   "gitlens.ai.enabled": false,
+  "git.replaceTagsWhenPull": true,
   // <<< New configurations will be HEAR <<<
 }

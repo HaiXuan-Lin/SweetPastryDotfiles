@@ -15,7 +15,6 @@
         "editorCursor.foreground": "#FFFFFF",
         "editorCursor.background": "#FFFFFF"
     },
-    "workbench.colorTheme": "One Dark Pro Night Flat",
     "workbench.editor.empty.hint": "hidden",
     "workbench.editor.scrollToSwitchTabs": true,
     "workbench.iconTheme": "material-icon-theme",
@@ -32,8 +31,7 @@
         "*.exe": "default",
         "*.PDF": "latex-workshop-pdf-hook",
         "*.pdf": "latex-workshop-pdf-hook",
-        "*.md": "default",
-        "*.csv": "gc-excelviewer-csv-editor"
+        "*.md": "default"
     },
     "editor.autoClosingBrackets": "beforeWhitespace",
     "editor.autoClosingDelete": "always",
@@ -122,7 +120,6 @@
     "explorer.confirmDragAndDrop": false,
     "explorer.confirmPasteNative": false,
     "explorer.fileNesting.enabled": true,
-    "terminal.integrated.altClickMovesCursor": false,
     "terminal.integrated.commandsToSkipShell": [
         "matlab.interrupt"
     ],
@@ -135,23 +132,6 @@
     "terminal.integrated.gpuAcceleration": "auto",
     "terminal.integrated.macOptionIsMeta": true,
     "terminal.integrated.smoothScrolling": true,
-    "custom-ui-style.external.imports": [
-        "file:///Users/Lin/.vscode/extensions/brandonkirbyson.vscode-animations-2.0.7/dist/updateHandler.js"
-    ],
-    "animations.CursorAnimation": true,
-    "animations.Install-Method": "Custom UI Style",
-    "animations.UseCursorColorForCursorAnimation": true,
-    "animations.CursorAnimationOptions": {
-        "TrailLength": 2
-    },
-    "animations.Durations": {
-        "Command-Palette": 100,
-        "Tabs": 100,
-        "Active": 100,
-        "Scrolling": 100,
-        "Smooth-Mode": 100,
-        "Focus-Dimming": 100
-    },
     "remoteHub.commitDirectlyWarning": "off",
     "remote.SSH.showLoginTerminal": true,
     "remote.SSH.useExecServer": false,
@@ -161,11 +141,8 @@
         "10.26.0.191": "linux",
         "10.26.3.46": "linux",
         "10.26.0.254": "linux",
-        "10.26.0.254-hychen": "linux",
-        "10.26.0.254-yhchen": "linux",
-        "10.26.0.251-awu": "linux",
-        "10.26.0.191-hjchen": "linux",
-        "10.26.0.254-hjchen": "linux"
+        "10.26.3.46-hxlin": "linux",
+        "10.26.0.191-hxlin": "linux"
     },
     "diffEditor.ignoreTrimWhitespace": true,
     "diffEditor.hideUnchangedRegions.enabled": true,
@@ -364,6 +341,7 @@
         "*.aux",
         "*.bbl",
         "*.blg",
+        "*.bcf",
         "*.idx",
         "*.ind",
         "*.lof",
@@ -383,6 +361,8 @@
         "*.dvi",
         "*.synctex.gz",
         "*.gz",
+        "*.bcf-SAVE-ERROR",
+        "*.run.xml",
         "*.pdf"
     ],
     "code-runner.runInTerminal": true,
@@ -402,7 +382,7 @@
     "notebook.output.lineHeight": 2,
     "notebook.output.textLineLimit": 15,
     "markdown-preview-enhanced.codeBlockTheme": "vs.css",
-    "markdown-preview-enhanced.enablePreviewZenMode": false,
+    "markdown-preview-enhanced.enablePreviewZenMode": true,
     "markdown-preview-enhanced.enableScriptExecution": true,
     "markdown-preview-enhanced.HTML5EmbedIsAllowedHttp": true,
     "markdown-preview-enhanced.latexEngine": "xelatex",
@@ -422,10 +402,6 @@
     "better-comments.highlightPlainText": true,
     "vscode-office.openOutline": true,
     "todohighlight.isEnable": false,
-    "animations.Enabled": true,
-    "apc.imports": [
-        "file://${userHome}/.vscode/extensions/brandonkirbyson.vscode-animations-2.0.7/dist/updateHandler.js"
-    ],
     "cSpell.userWords": [
         "coloneqq",
         "infty",
@@ -455,12 +431,15 @@
         "**/.svn": false,
         "**/Thumbs.db": false
     },
-    "vscode_custom_css.imports": [],
+    "vscode_custom_css.imports": [
+        "file:///Users/Lin/.vscode/extensions/brandonkirbyson.vscode-animations-2.0.9/dist/updateHandler.js"
+    ],
     "fortran.notifications.releaseNotes": false,
     "extensions.experimental.affinity": {
         "asvetliakov.vscode-neovim": 1
     },
     "cSpell.enabledSchemes": {
+        "chatSessionInput": true,
         "comment": true,
         "file": true,
         "gist": true,
@@ -479,10 +458,14 @@
     },
     "terminal.integrated.cursorBlinking": true,
     "claudeCode.useTerminal": true,
-    "cursor.cpp.disabledLanguages": [
-        "plaintext",
-        "markdown",
-        "scminput"
-    ],
-    "cursor.composer.queueMessageDefaultBehavior": "steer"
+    "editor.hideCursorInOverviewRuler": true,
+    "workbench.experimental.modernUI": false,
+    "workbench.preferredDarkColorTheme": "One Dark Pro Night Flat",
+    "workbench.preferredHighContrastColorTheme": "One Dark Pro Night Flat",
+    "workbench.preferredHighContrastLightColorTheme": "One Dark Pro Night Flat",
+    "application.shellEnvironmentResolutionTimeout": 20,
+    "workbench.colorTheme": "One Dark Pro Night Flat",
+    "gitlens.graph.details.location": "auto",
+    "gitlens.ai.enabled": false,
+    "remote.autoForwardPortsSource": "hybrid"
 }

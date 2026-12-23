@@ -1,3 +1,6 @@
+# The following lines were added by Docker Desktop to add commands to your PATH.
+export PATH="$PATH:/Users/Lin/.docker/bin"
+# End of Docker Desktop section.
 
 # >>> conda initialize >>>
 # !! Contents within this block are managed by 'conda init' !!
@@ -19,3 +22,5 @@ unset __conda_setup
 export SDKMAN_DIR="$HOME/.sdkman"
 [[ -s "$HOME/.sdkman/bin/sdkman-init.sh" ]] && source "$HOME/.sdkman/bin/sdkman-init.sh"
 . "$HOME/.cargo/env"
+
+export PATH="$HOME/.elan/bin:$PATH"
