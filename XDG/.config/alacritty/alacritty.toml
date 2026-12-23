@@ -10,16 +10,17 @@ blink_timeout = 15
 shape = "Beam"
 blinking = "On"
 
+# Same weights as kitty: Medium / Bold / Retina (italic) / Bold (bold italic)
 [font]
 size = 18.0
 
 [font.bold]
 family = "FiraCode Nerd Font Mono"
-style = "Regular"
+style = "Bold"
 
 [font.bold_italic]
 family = "FiraCode Nerd Font Mono"
-style = "Retina"
+style = "Bold"
 
 [font.glyph_offset]
 x = 0
@@ -31,7 +32,7 @@ style = "Retina"
 
 [font.normal]
 family = "FiraCode Nerd Font Mono"
-style = "Regular"
+style = "Medium"
 
 [font.offset]
 x = 0
